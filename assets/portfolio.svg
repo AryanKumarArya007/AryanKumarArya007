@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="40" height="40" viewBox="0 0 40 40"><rect width="40" height="40" rx="11" fill="#162236"/><circle cx="20" cy="20" r="16" fill="#fbac7e"/><g transform="translate(14.4 3) scale(.14)">
+<defs><linearGradient id="a"><stop stop-color="#ff9963"/><stop offset=".11" stop-color="#fff7dc"/><stop offset=".33" stop-color="#dad4cc"/><stop offset=".6" stop-color="#53505a"/><stop offset=".87" stop-color="#17131a"/><stop offset="1" stop-color="#ff794a"/></linearGradient><linearGradient id="b"><stop stop-color="#fa723b"/><stop offset=".16" stop-color="#4e3836"/><stop offset=".68" stop-color="#120e10"/><stop offset="1" stop-color="#ff5a21"/></linearGradient>
+<g id="booster"><path d="M12 204v-92q0-10 7-21 7 10 7 21v92z" fill="url(#a)"/><path d="M12 179 3 204v8l10-6m-1-95h14v7H12zm0 85h14v12H12zm3 12h8l3 9H12z" fill="url(#b)"/><path stroke="#402223" d="M12 127h14m-14 60h14"/></g></defs>
+<path fill="url(#a)" d="M26 210V68l-3-9V36Q23 20 40 0q17 20 17 36v23l-3 9v142Z"/>
+<path fill="url(#b)" d="M26 68h28v22H26zm0 118 14-27 14 27v27H26zm2 39 3-12h18l3 12z"/>
+<path fill="#21181a" d="M32 30h16v5H32zm5 67h4v50h-4z"/>
+<path stroke="#372628" d="M23 54h34M26 94h28m-28 63h28"/>
+<use xlink:href="#booster"/><use xlink:href="#booster" x="42"/><path fill="#fff3ba" d="M12 217h14l-7 17zm42 0h14l-7 17zm-26 8h24l-12 10z"/>
+</g></svg>
