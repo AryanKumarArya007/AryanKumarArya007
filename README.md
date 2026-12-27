@@ -1,99 +1,49 @@
-<h1 style="color:#9B5DE5;">Hi 👋, I'm Aryan Kumar Arya</h1>
-
-<p style="color:#CDB4DB;">
-Computer Science and Engineering student at <b>National Institute of Technology, Patna</b>   
-working in <b>full-stack web development</b> and exploring  
-<b>ML, DL, NLP, and LLMs</b>, backed by strong core CS fundamentals.I am also active in hackathons and open source contributions(Smart India Hackathon 2025 Finalist).
+<p align="center">
+  <img src="./eclipse.svg" width="100%" alt="Aryan Kumar Arya • AI engineering and full-stack development" />
 </p>
 
-📫 <b>Email:</b> <span style="color:#B5179E;">aryankumararya2026@gmail.com</span>
-
----
-## 🌐 Connect
-<p>
-  <a href="https://www.linkedin.com/in/aryan-kumar-arya-84a61628b/">
-    <img src="https://img.icons8.com/color/48/linkedin.png" width="32"/>
-  </a>&nbsp;
-  <a href="https://github.com/AryanKumarArya007">
-    <img src="https://img.icons8.com/ios-filled/50/ffffff/github.png" width="32"/>
-  </a>&nbsp;
-  <a href="https://www.instagram.com/__ryaaaan.__/?next=%2F&hl=en">
-    <img src="https://img.icons8.com/color/48/instagram-new.png" width="32"/>
-  </a>&nbsp;
-  <a href="https://x.com/YOUR_X_HANDLE">
-    <img src="https://img.icons8.com/color/48/twitterx--v1.png" width="32"/>
-  </a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/aryan-kumar-arya-84a61628b/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
+  <a href="mailto:aryankumararya2026@gmail.com">Email</a> &nbsp; · &nbsp;
+  <a href="https://www.instagram.com/__ryaaaan.__/">Instagram</a>
 </p>
 
----
+I study **Computer Science and Engineering** at **NIT Patna**, where I’m pursuing a dual degree (B.Tech + M.Tech) with a specialization in Data Science. I build full-stack apps and work on search systems that let people check an AI answer against its source.
 
-<p>
-  <img 
-    src="https://github.com/AryanKumarArya007/AryanKumarArya007/blob/main/developer.jpg"
-    width="100%"
-    height="400"
-    style="object-fit: cover;"
-  />
-</p>
+At **Hindustan Aeronautics Limited**, I built a tool for searching aerospace manuals offline. I also completed a full-stack web development internship at **IIT Ropar**.
 
----
+## Selected projects
 
-## 🛠 Languages & Tools
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="36"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="36"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="36"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="36"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="36"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="36"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="36"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="36"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" width="36"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="36"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="36"/>
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="36"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="36"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="36"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="36"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="36"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="36"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="36"/>
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="36"/>
-  <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" width="36"/>
-  <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" width="36"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="36"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="36"/>
-</p>
+### [Hybrid RAG ↗](https://github.com/AryanKumarArya007/Enterprise-Document-Intelligence-Platform-using-Hybrid-RAG)
 
----
+A part number needs an exact match. A question about a procedure might use completely different words from the manual. I combined keyword and vector search to handle both, then added reranking and citations so readers can check the original passage.
 
-## 📊 GitHub Overview
+`Python`  `FastAPI`  `ChromaDB`  `BM25`  `React`
 
-<!-- <p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AryanKumarArya007&theme=react-dark&color=9B5DE5&line=9B5DE5&point=C77DFF&hide_border=true"/>
-</p> -->
+### [August & Sage ↗](https://github.com/AryanKumarArya007/AugustANDSage)
 
-<p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AryanKumarArya007&theme=dracula"/>
-</p>
+I built an apparel store where shoppers can browse recommendations, choose a size and pay through Stripe or Razorpay. The admin dashboard lets the store team manage inventory and track orders through delivery.
 
-<p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AryanKumarArya007&theme=dracula&utcOffset=5.5"/>
-</p>
+`React`  `Node.js`  `Express`  `MongoDB`  `Cloudinary`
 
----
+## Beyond the code
 
-## 🧠 Current Focus
-- Full-stack web development with modern frameworks  
-- Applying ML & DL concepts to practical systems  
-- Understanding large-scale software and AI architectures  
-- Improving problem-solving and code quality  
+- **Smart India Hackathon 2025 · Grand finalist** — My team brought admissions, fees, hostel allocation and exams into one student management system.
+- **Flipkart GRiD 8.0** · National semifinalist
+- **National Talent Search Examination** · NTSE scholar
+- **800+ problems solved** across [LeetCode](https://leetcode.com/u/CodingGamma_/), [Codeforces](https://codeforces.com/profile/aryankarya007) and [CodeChef](https://www.codechef.com/users/infinito_ryan).
 
----
+<details>
+<summary><b>More tools I work with</b></summary>
 
-<p>
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2CBF,50:9D4EDD,100:C77DFF&height=120&section=footer"
-    width="100%"
-  />
+**Languages**  ·  C++, Python, JavaScript, Java, SQL  
+**Web**  ·  Next.js, React, Tailwind CSS, Node.js, Express, FastAPI  
+**Machine learning**  ·  PyTorch, scikit-learn, NumPy, pandas, LangChain  
+**Data**  ·  PostgreSQL, MySQL, MongoDB, ChromaDB
+
+</details>
+
+<p align="center">
+  <img src="./horizon.svg" width="100%" alt="" />
+  <a href="mailto:aryankumararya2026@gmail.com">aryankumararya2026@gmail.com</a>
 </p>
