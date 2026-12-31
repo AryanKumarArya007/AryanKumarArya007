@@ -1,4 +1,4 @@
-<img src="./assets/launch.svg" width="100%" alt="Aryan Kumar Arya — Full-Stack Developer and AI Engineer · NIT Patna CSE ’28" />
+<img src="./assets/mountains.jpg" width="100%" alt="Aryan Kumar Arya — Full-Stack Developer and AI Engineer · NIT Patna CSE ’28" />
 
 <p align="center">
   <a href="https://aryankumararya007.github.io/"><img src="./assets/portfolio.svg" width="38" alt="Portfolio" title="Portfolio" /></a> &nbsp;
@@ -50,4 +50,4 @@ I work with Machine Learning, Deep Learning (RNNs, LSTMs and GRUs), Generative A
 | 2026 | **NPTEL · The Joy of Computing Using Python** | Scored **96%** and ranked in the **top 5%** of 21,919 certified learners |
 | 2025 | **Smart India Hackathon** | National grand finalist in the Software Edition, selected from 72,000+ teams |
 | 2024 | **Web Weaver · NIT Patna** | Won second prize in the ByteHunt web development competition |
-| 2021 | **National Talent Search Examination** | Earned the **NTSE scholarship** after clearing NTSE Stage-1 ranking **33rd in Karnataka** in Stage 1 and clearing NTSE Stage-2 |
+| 2021 | **National Talent Search Examination** | Earned the **NCERT scholarship** after ranking **33rd in Karnataka** in Stage 1 |
